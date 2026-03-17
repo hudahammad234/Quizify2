@@ -1,0 +1,5 @@
+{
+  "name": "Quizify",
+  "description": "An AI-powered tool that summarizes text and generates interactive quiz questions with answers.",
+  "requestFramePermissions": []
+}
